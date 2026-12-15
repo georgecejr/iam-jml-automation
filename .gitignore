@@ -1,0 +1,25 @@
+# Secrets and environment-specific material
+*.env
+*.secret
+*password*
+*credential*
+*.pfx
+*.p12
+*.key
+
+# Runtime logs and generated output
+logs/
+*.log
+*.jsonl
+*.transcript
+
+# PowerShell/editor temporary files
+*.ps1xml
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+
+# Editor metadata
+.vscode/
